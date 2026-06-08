@@ -16,7 +16,7 @@ import {
   Shield, 
   Info, 
   Type, 
-  Gift 
+  Gift
 } from "lucide-react";
 import { useCartStore } from "@/store/useCartStore";
 
@@ -113,6 +113,7 @@ export default function CustomizerPage() {
   const [selectedGlass, setSelectedGlass] = useState(GLASS_TYPES[1]); // Domed default
   const [selectedBox, setSelectedBox] = useState(PRESENTATION_BOXES[0]);
   const [bespokeInscription, setBespokeInscription] = useState("NUROXA ATELIER");
+
 
   // Customizer Flow / Viewer State
   const [activeTab, setActiveTab] = useState<"base" | "case" | "dial" | "strap" | "extras">("base");
@@ -832,6 +833,8 @@ export default function CustomizerPage() {
         </div>
 
       </div>
+
+
     </div>
   );
 }

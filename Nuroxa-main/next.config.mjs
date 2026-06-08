@@ -15,6 +15,10 @@ const nextConfig = {
         destination: 'http://localhost:8080/api/users/:path*',
       },
       {
+        source: '/api/concierge',
+        destination: 'http://localhost:5000/api/concierge',
+      },
+      {
         source: '/api/products/:path*',
         destination: 'http://localhost:8080/api/watches/:path*',
       },
